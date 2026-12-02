@@ -21,7 +21,6 @@ Model; üç fazlı besleme, anahtarlama sistemi, dokuz yük, RMS ölçümleri ve
 Projenin kapsamı ve tasarım çalışmalarının ayrıntıları için rapora göz atabilirsiniz:
 
 - [İHA Aktif Yük Dengeleme Algoritmasının Geliştirilmesi ve Simülasyonu](paper/%C4%B0HA%20Aktif%20Y%C3%BCk%20Dengeleme%20Algoritmas%C4%B1n%C4%B1n%20Geli%C5%9Ftirilmesi%20ve%20Sim%C3%BClasyonu.pdf)
-- [Word sürümünü indir](paper/%C4%B0HA%20Aktif%20Y%C3%BCk%20Dengeleme%20Algoritmas%C4%B1n%C4%B1n%20Geli%C5%9Ftirilmesi%20ve%20Sim%C3%BClasyonu.docx)
 
 ## Algoritma
 
