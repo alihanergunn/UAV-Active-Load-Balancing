@@ -16,6 +16,13 @@ Model; üç fazlı besleme, anahtarlama sistemi, dokuz yük, RMS ölçümleri ve
 
 ![Yük dengeleme sisteminin blok düzeyindeki mimarisi](data/system-data-pic/System.png)
 
+## Proje Raporu
+
+Projenin kapsamı ve tasarım çalışmalarının ayrıntıları için rapora göz atabilirsiniz:
+
+- [Proje raporunu PDF olarak görüntüle](paper/%C4%B0HA%20Aktif%20Y%C3%BCk%20Dengeleme%20Algoritmas%C4%B1n%C4%B1n%20Geli%C5%9Ftirilmesi%20ve%20Sim%C3%BClasyonu.pdf)
+- [Word sürümünü indir](paper/%C4%B0HA%20Aktif%20Y%C3%BCk%20Dengeleme%20Algoritmas%C4%B1n%C4%B1n%20Geli%C5%9Ftirilmesi%20ve%20Sim%C3%BClasyonu.docx)
+
 ## Algoritma
 
 Faz dengesizlik indeksi (FDI), faz akımlarının ortalamasına göre hesaplanır:
